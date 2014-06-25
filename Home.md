@@ -13,26 +13,26 @@ De esta manera se fomenta la participación ciudadana, buscando lograr una mayor
 
 ### Manuales
 
-* Creación de Datasets (usuario)
-* Aprobación de Datasets (administrador)
+* [Creación de Datasets (usuario)](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Manual-del-Administrador:-Gesti%C3%B3n-de-Usuarios-y-Datasets)
+* [Aprobación de Datasets (administrador)](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Manual-del-Administrador:-Gesti%C3%B3n-de-Usuarios-y-Datasets)
 
 
 ### Extensiones
 
 Actualmente se cuenta con las siguientes extensiones:
 
-* Extensión + Widget de Twitter
-* Banner slider
-* Nube de tags
-* Metadatos adicionales
-* Autorización en CKAN
-* Traducción de extensiones
+* [Extensión + Widget de Twitter](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-del-widget-de-Twitter-con-CKAN)
+* [Banner slider](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-de-banner-estilo-carrusel-con-CKAN)
+* [Nube de tags](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-de-nube-de-etiquetas-con-CKAN)
+* [Metadatos adicionales](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Definici%C3%B3n-de-campos-adicionales-para-Conjuntos-de-Datos-y-Recursos-CKAN)
+* [Autorización en CKAN](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Configuraci%C3%B3n-de-la-autorizaci%C3%B3n-en-CKAN)
+* [Traducción de extensiones](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Internacionalizaci%C3%B3n-de-extensiones-en-CKAN)
 
 
 ### Instalación
 
-* Instalación en un entorno de desarrollo
-* Puesta en producción.
+* [Instalación en un entorno de desarrollo](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Instalaci%C3%B3n-en-un-entorno-de-desarrollo)
+* [Puesta en producción](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Puesta-en-Producci%C3%B3n-de-CKAN)
 
 
 ### Equipo técnico
