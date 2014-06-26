@@ -13,7 +13,7 @@ De esta manera se fomenta la participación ciudadana, buscando lograr una mayor
 
 ### Manuales
 
-* [Creación de Datasets (usuario)](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Manual-del-Administrador:-Gesti%C3%B3n-de-Usuarios-y-Datasets)
+* [Creación de Datasets (usuario)](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Manual-del-Usuario:-Proceso-de-Creaci%C3%B3n-de-Datasets)
 * [Aprobación de Datasets (administrador)](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Manual-del-Administrador:-Gesti%C3%B3n-de-Usuarios-y-Datasets)
 
 
