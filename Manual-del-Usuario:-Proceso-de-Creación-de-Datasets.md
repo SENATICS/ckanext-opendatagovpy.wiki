@@ -1,10 +1,9 @@
-
-1.  [Introducción](#HIntroducciF3n)
-2.  [Registro de Usuario](#HRegistrodeUsuario)
-3.  [Inicio de Sesión](#HIniciodeSesiF3n)
-4.  [Requisitos adicionales](#HRequisitosadicionales)
-5.  [Creación del Dataset](#HCreaciF3ndelDataset)
-6.  [Conclusión](#HConclusiF3n)
+1.  [Introducción](#introducci%C3%B3n)
+2.  [Registro de Usuario](#registro-de-usuario)
+3.  [Inicio de Sesión](#inicio-de-sesi%C3%B3n)
+4.  [Requisitos adicionales](#requisitos-adicionales)
+5.  [Creación del Dataset](#creaci%C3%B3n-del-dataset)
+6.  [Conclusión](#conclusi%C3%B3n)
 
 Introducción
 ============
