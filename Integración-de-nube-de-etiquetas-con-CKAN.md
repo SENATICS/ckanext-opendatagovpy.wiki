@@ -1,8 +1,8 @@
-1.  [Introducción](#HIntroducciF3n)
+1.  [Introducción](#introducci%C3%B3n)
 2.  [Requerimientos](#HRequerimientos)
 3.  [Integración de la nube de
-    etiquetas](#HIntegraciF3ndelanubedeetiquetas)
-4.  [Verificación de los resultados](#HVerificaciF3ndelosresultados)
+    etiquetas](#integraci%C3%B3n-de-la-nube-de-etiquetas)
+4.  [Verificación de los resultados](#verificaci%C3%B3n-de-los-resultados)
 
 Introducción
 ============
