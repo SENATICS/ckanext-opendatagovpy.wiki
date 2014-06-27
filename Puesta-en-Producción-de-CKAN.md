@@ -1,10 +1,10 @@
 1.  [Introducción](#HIntroducciF3n)
-2.  [Requerimientos](#HRequerimientos)
-3.  [Instalación de CKAN](#HInstalaciF3ndeCKAN)
-4.  [Integración con Apache y Nginx](#HIntegraciF3nconApacheyNginx)
-5.  [Integración del CKAN Filestore](#HIntegraciF3ndelCKANFilestore)
-6.  [Integración del CKAN Datastore](#HIntegraciF3ndelCKANDatastore)
-7.  [Integración con el Datapusher](#HIntegraciF3nconelDatapusher)
+2.  [Requerimientos](#requerimientos)
+3.  [Instalación de CKAN](#instalaci%C3%B3n-de-ckan)
+4.  [Integración con Apache y Nginx](#integraci%C3%B3n-con-apache-y-nginx)
+5.  [Integración del CKAN Filestore](#integraci%C3%B3n-del-ckan-filestore)
+6.  [Integración del CKAN Datastore](#integraci%C3%B3n-del-ckan-datastore)
+7.  [Integración con el Datapusher](#integraci%C3%B3n-con-el-datapusher)
 
 Introducción
 ============
