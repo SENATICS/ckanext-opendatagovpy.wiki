@@ -9,7 +9,7 @@ Introducción
 ============
 
 La metodología de apertura de datos que ofrece CKAN está basada en el
-concepto de los datasets.\
+concepto de los datasets.
 Un dataset de CKAN es una colección de recursos de datos (como
 ficheros), junto con una descripción y otra información, unida a una
 URL. Los conjuntos de datos son lo que los usuarios ven cuando buscan un
