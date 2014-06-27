@@ -1,13 +1,12 @@
-
-1.  [Introducción](#HIntroducciF3n)
-2.  [Requerimientos](#HRequerimientos)
-3.  [Configuración de Babel](#HConfiguraciF3ndeBabel)
+1.  [Introducción](#introducci%C3%B3n)
+2.  [Requerimientos](#requerimientos)
+3.  [Configuración de Babel](#configuraci%C3%B3n-de-babel)
 4.  [Implementación de un comando Paster de
-    Internacionalización](#HImplementaciF3ndeuncomandoPasterdeInternacionalizaciF3n)
+    Internacionalización](#implementaci%C3%B3n-de-un-comando-paster-de-internacionalizaci%C3%B3n)
 5.  [Internacionalización para un
-    idioma](#HInternacionalizaciF3nparaunidioma)
-6.  [Actualización del catálogo](#HActualizaciF3ndelcatE1logo)
-7.  [Verificación de los resultados](#HVerificaciF3ndelosresultados)
+    idioma](#internacionalizaci%C3%B3n-para-un-idioma)
+6.  [Actualización del catálogo](#actualizaci%C3%B3n-del-cat%C3%A1logo)
+7.  [Verificación de los resultados](#verificaci%C3%B3n-de-los-resultados)
 
 Introducción
 ============
