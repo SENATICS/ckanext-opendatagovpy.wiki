@@ -1,10 +1,10 @@
-1.  [Introducción](#HIntroducciF3n)
-2.  [Requerimientos](#HRequerimientos)
+1.  [Introducción](#introducci%C3%B3n)
+2.  [Requerimientos](#requerimientos)
 3.  [Creación de una extensión de
-    CKAN](#HCreaciF3ndeunaextensiF3ndeCKAN)
-4.  [Generación del widget de Twitter](#HGeneraciF3ndelwidgetdeTwitter)
+    CKAN](#creaci%C3%B3n-de-una-extensi%C3%B3n-de-ckan)
+4.  [Generación del widget de Twitter](#generaci%C3%B3n-del-widget-de-twitter)
 5.  [Integración del widget de Twitter con
-    CKAN](#HIntegraciF3ndelwidgetdeTwitterconCKAN)
+    CKAN](#integraci%C3%B3n-del-widget-de-twitter-con-ckan)
 
 Introducción
 ============
