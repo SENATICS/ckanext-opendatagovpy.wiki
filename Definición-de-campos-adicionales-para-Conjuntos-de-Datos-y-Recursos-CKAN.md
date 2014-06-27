@@ -1,13 +1,13 @@
 1.  [Introducción](#HIntroducciF3n)
-2.  [Requisitos](#HRequisitos)
+2.  [Requisitos](#requisitos)
 3.  [Campos adicionales para Conjuntos de
-    Datos](#HCamposadicionalesparaConjuntosdeDatos)
+    Datos](#campos-adicionales-para-conjuntos-de-datos)
 4.  [Campos de definición de esquema para
-    Recursos](#HCamposdedefiniciF3ndeesquemaparaRecursos)
+    Recursos](#campos-de-definici%C3%B3n-de-esquema-para-recursos)
 5.  [Campos adicionales dinámicos para
-    Recursos](#HCamposadicionalesdinE1micosparaRecursos)
+    Recursos](#campos-adicionales-din%C3%A1micos-para-recursos)
 6.  [Añadir campos adicionales al índice de
-    búsqueda](#HAF1adircamposadicionalesalEDndicedebFAsqueda)
+    búsqueda](#a%C3%B1adir-campos-adicionales-al-%C3%ADndice-de-b%C3%BAsqueda)
 
 Introducción
 ============
