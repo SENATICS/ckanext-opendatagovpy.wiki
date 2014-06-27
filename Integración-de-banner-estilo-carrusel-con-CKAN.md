@@ -1,7 +1,7 @@
-1.  [Introducción](#HIntroducciF3n)
-2.  [Requerimientos](#HRequerimientos)
-3.  [Integración del banner con CKAN](#HIntegraciF3ndelbannerconCKAN)
-4.  [Verificación de los resultados](#HVerificaciF3ndelosresultados)
+1.  [Introducción](#introducci%C3%B3n)
+2.  [Requerimientos](#requerimientos)
+3.  [Integración del banner con CKAN](#integraci%C3%B3n-del-banner-con-ckan)
+4.  [Verificación de los resultados](#verificaci%C3%B3n-de-los-resultados)
 
 Introducción
 ============
