@@ -1,4 +1,4 @@
-1.  [Introducción](#HIntroducciF3n)
+1.  [Introducción](#introducci%C3%B3n)
 2.  [Requerimientos](#requerimientos)
 3.  [Instalación de CKAN](#instalaci%C3%B3n-de-ckan)
 4.  [Integración con Apache y Nginx](#integraci%C3%B3n-con-apache-y-nginx)
