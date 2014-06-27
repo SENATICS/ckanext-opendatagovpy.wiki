@@ -229,6 +229,19 @@ botón "Terminar" en la parte inferior del mismo.
 
 ![create\_dataset4.png](http://datosparaguay.org/xwiki/bin/download/herramientas/creacion_dataset/create_dataset4.png?width=800)
 
+**6.** Una vez creado el conjunto de datos, se desplegará en pantalla un resumen descriptivo del mismo. Los grupos del catálogo de datos representan otra manera de categorizar los conjuntos de datos, adicional a las organizaciones y las etiquetas.
+
+Los grupos pueden utilizarse para agrupar los conjuntos de datos relacionados a un mismo tema, como educación, salud, cultura, etc. De modo a añadir el conjunto de datos recientemente creado a un grupo, se debe acceder a la pestaña de "Grupos" en la página del conjunto de datos.
+
+
+![create\grupos1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/creacion_dataset/grupos1.png?width=800)
+
+
+**7.** Finalmente, seleccionar el grupo al cual se desea asociar el conjunto de datos y presionar el botón "Añadir al Grupo". Este paso puede repetirse para todos los grupos a los cuales se desea asociar el conjunto de datos.
+
+
+![create\add_grupo.png.png](http://datosparaguay.org/xwiki/bin/download/herramientas/creacion_dataset/add_grupo.png?width=800)
+
 Conclusión
 ==========
 
