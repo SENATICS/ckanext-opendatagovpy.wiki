@@ -1,8 +1,8 @@
-1.  [Introducción](#HIntroducciF3n)
-2.  [Requisitos](#HRequisitos)
+1.  [Introducción](#introducci%C3%B3n)
+2.  [Requisitos](#requisitos)
 3.  [Configuración de la
-    Autorización](#HConfiguraciF3ndelaAutorizaciF3n)
-4.  [Verificación de los resultados](#HVerificaciF3ndelosresultados)
+    Autorización](#configuraci%C3%B3n-de-la-autorizaci%C3%B3n)
+4.  [Verificación de los resultados](#verificaci%C3%B3n-de-los-resultados)
 
 Introducción
 ============
