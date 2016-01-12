@@ -42,7 +42,7 @@ creación de un dataset privado por parte del usuario y la posterior
 aprobación del administrador de la organización. La siguiente figura
 presenta el proceso general de publicación de un dataset.
 
-![dataset\_publish.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/dataset_publish.png?width=900)Este
+![dataset\_publish.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/dataset_publish.png?width=900)Este
 tutorial presenta los distintos procesos de los cuales es responsable un
 administrador, ya sea del sistema o de una organización, necesarios para
 la publicación de un dataset en CKAN. En primer lugar, el administrador
@@ -60,7 +60,7 @@ Estos requisitos son:
 
 Más información sobre el proceso de creación de datasets por parte de un
 usuario puede encontrarse en la página correspondiente de la wiki:
-[http://datosparaguay.org/xwiki/bin/edit/herramientas/creacion\_dataset](http://datosparaguay.org/xwiki/bin/view/herramientas/creacion_dataset "Creación de Datasets").
+[http://datosparaguay.org/xwiki/bin/edit/herramientas/creacion\_dataset](http://62.210.127.95/xwiki/bin/view/herramientas/creacion_dataset "Creación de Datasets").
 
 Posteriormente, es responsabilidad del administrador de cada
 organización verificar y aprobar para su publicación los datasets
@@ -72,7 +72,7 @@ Creación de una Organización
 La siguiente figura presenta el proceso de **creación de una
 organización** por parte del administrador del sistema.
 
-![Creación de Organización.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/Creaci%C3%B3n%20de%20Organizaci%C3%B3n.png?width=800)
+![Creación de Organización.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/Creaci%C3%B3n%20de%20Organizaci%C3%B3n.png?width=800)
 
 Para crear una organización en un portal CKAN pueden seguirse los
 siguientes pasos:
@@ -81,7 +81,7 @@ siguientes pasos:
 enlace en el menú superior de CKAN, y presionar el botón "Agregar
 Organización".
 
-![org\_create.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/org_create.png?width=800)
+![org\_create.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/org_create.png?width=800)
 
 **2.** Completar el formulario de nueva organización, el cual incluye
 los siguientes campos:
@@ -90,7 +90,7 @@ los siguientes campos:
 -   Descripción: un breve comentario acerca de la organización.
 -   Imagen: para utilizar como logo de la organización en el portal.
 
-![org\_create1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/org_create1.png?width=800)
+![org\_create1.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/org_create1.png?width=800)
 
 Una vez completado el formulario de nueva organización, presionar el
 botón "Crear Organización" para completar el proceso de creación. Los
@@ -106,7 +106,7 @@ presenta el proceso de **inclusión de un usuario a la organización** por
 parte del administrador de la misma.
 
 ![Inclusión de Usuario a
-Organización.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/Inclusión%20de%20Usuario%20a%20Organización.png)
+Organización.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/Inclusión%20de%20Usuario%20a%20Organización.png)
 
 Un usuario puede añadirse a la organización mediante los siguentes
 pasos:
@@ -114,14 +114,14 @@ pasos:
 **1.** En la página de la organización a la cual se desea agregar al
 usuario, presionar el botón "Administrar".
 
-![user\_create.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/Inclusi%C3%B3n%20de%20Usuario%20a%20Organizaci%C3%B3n.png?width=800)
+![user\_create.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/Inclusi%C3%B3n%20de%20Usuario%20a%20Organizaci%C3%B3n.png?width=800)
 
 **2.** Se desplegará la página de administración de la organización en
 cuestión, donde pueden editarse los diferentes atributos de la misma.
 Para añadir un usuario a la organización, ingresar a la pestaña
 "Miembros".
 
-![user\_create1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create.png?width=800)
+![user\_create1.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/user_create.png?width=800)
 
 **3.** A continuación se desplegará la lista de miembros actuales de la
 organización con su respectivo rol. Los miembros de una organización
@@ -136,7 +136,7 @@ pueden tener uno de los siguientes roles:
 -   **Miembro:**puede ver los datasets privados de la organización, pero
     no puede gestionar usuarios ni datasets.
 
-![user\_create2.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create2.png?width=800)
+![user\_create2.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/user_create2.png?width=800)
 
 Presionar el botón "Agregar Miembro".
 
@@ -146,7 +146,7 @@ añadir a la organización no está registrado en CKAN, ingresar su
 dirección de correo electrónico en el campo correspondiente y presionar
 el botón "Agregar Miembro."
 
-![user\_create3.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create3.png?width=800)
+![user\_create3.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/user_create3.png?width=800)
 
 CKAN enviará una dirección a la dirección de correo electrónico
 proveída, incluyendo un enlace para facilitar el registro del usuario.
@@ -157,7 +157,7 @@ dentro de la organización. De acuerdo al proceso planteado en este
 documento, para permitir al usuario crear datasets privados debe
 asignársele el rol de **editor**.
 
-![user\_create4.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create4.png?width=800)
+![user\_create4.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/user_create4.png?width=800)
 
 Finalmente, presionar el botón "Agregar Miembro". Con esto se habrá
 añadido al usuario seleccionado a la organización.
@@ -172,7 +172,7 @@ recursos cumplan con los requisitos mínimos de calidad establecidos para
 su publicación. La siguiente figura presenta el proceso de **aprobación
 de un dataset** por parte del administrador de la organización.
 
-![Aprobación de Datasets.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/Aprobaci%C3%B3n%20de%20Datasets.png?width=800)
+![Aprobación de Datasets.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/Aprobaci%C3%B3n%20de%20Datasets.png?width=800)
 
 Un dataset puede aprobarse mediante los siguientes pasos:
 
@@ -181,12 +181,12 @@ seleccionar el dataset que se desea aprobar. Los datasets privados
 (pendientes de aprobación) se distinguen mediante una etiqueta de
 "Privado" y la figura de un candado*.*
 
-![approve\_dataset.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset.png?width=800)
+![approve\_dataset.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset.png?width=800)
 
 **2.** En la página del dataset, en la cual se presenta un resumen del
 mismo, presionar el botón "Administrar".
 
-![approve\_dataset1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset1.png?width=800)
+![approve\_dataset1.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset1.png?width=800)
 
 **3.** A continuación se desplegará la página de administración del
 dataset. Antes de aprobar el dataset, el administrador deberá verificar
@@ -198,7 +198,7 @@ los datos que se presentan en esta página.Esto incluye:
     recursos del dataset, los cuales pueden encontrarse bajo la pestaña
     de "Recursos".
 
-![approve\_dataset2.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset2.png?width=800)
+![approve\_dataset2.png](http://62.210.127.95/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset2.png?width=800)
 
 Una vez culminada la verificación del dataset y sus recursos, el
 administrador puede cambiar la visibilidad de "Privado" a "Público" y
