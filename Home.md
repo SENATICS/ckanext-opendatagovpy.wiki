@@ -1,6 +1,6 @@
 ## Bienvenidos a la Wiki del proyecto Datos.gov.py.
 
-Esta proyecto corresponde a las extensiones desarrolladas para el Catálogo de Datos Abiertos Nacional del Paraguay disponible en la URL http://datos.gov.py.
+Esta proyecto corresponde a las extensiones desarrolladas para el Catálogo de Datos Abiertos Nacional del Paraguay disponible en la URL https://www.datos.gov.py.
 
 ### datos.gov.py
 El Gobierno Paraguayo está liberando datos públicos para ayudar a la gente a entender cómo funciona su gobierno y cómo se realiza la gestión de los recursos de Gobierno. Datos.gov.py es un portal de acceso a estos datos abiertos gubernamentales. A través del portal Datos.gov.py , se posibilita a cualquier ciudadano, instituciones, empresas y funcionarios, tener acceso simple, libre y dinámico, a conjunto de datos abiertos gubernamentales. El objetivo del portal es fomentar la transparencia ayudando a la ciudadanía a enterarse y entender la gestión del estado en el uso de la cosa pública.
